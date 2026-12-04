@@ -1,4 +1,4 @@
-# Hello! I'm Felipe
+# Hello!
 
 <kbd>
 <img align="left" width="100%" src="images/banner.png" />
