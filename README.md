@@ -10,12 +10,13 @@
 - 🌲 Currently working as senior software engineer
 - 😸 Working on personal projects too!
 - ☕️ Coffee brews, books and videogames are other of my interests!
+<!--
 
 ### You can find me here:
   
 [<img src="https://img.shields.io/badge/Website-teal?logo=netlify&logoColor=white" style="height:25px;">][website]
 [![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)][linkedin]
-
+-->
 ## Stack
 [![Go](https://img.shields.io/badge/Go-%2300ADD8.svg?&logo=go&logoColor=white)](#)
 [![C#](https://custom-icon-badges.demolab.com/badge/C%23-%23239120.svg?logo=cshrp&logoColor=white)](#)
